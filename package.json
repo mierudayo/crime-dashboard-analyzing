@@ -13,10 +13,6 @@
   "scripts": {
     "test": "node js/processing.js"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/janarosmonaliev/nypd-crime-visualized.git"
-  },
   "keywords": [
     "data",
     "visualization",
@@ -26,10 +22,5 @@
     "data",
     "map"
   ],
-  "author": "Zhanarbek Osmnaliev",
-  "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/janarosmonaliev/nypd-crime-visualized/issues"
-  },
-  "homepage": "https://github.com/janarosmonaliev/nypd-crime-visualized#readme"
+  "license": "MIT"
 }
